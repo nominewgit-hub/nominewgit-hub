@@ -3,7 +3,7 @@
 **Computer Engineering Student | COMSATS University Islamabad, Abbottabad Campus | Graduating 2027**
 
 - **Main direction:** computer networking and communication systems
-- **Studying now:** CCNA, in online classes with Saylani Welfare
+- **Studying now:**  7th Semester COMSATS University Abbottabad Campus, CCNA, in online classes with Saylani Welfare
 - **Also interested in:** AI, machine learning and digital image processing
 - **Working on:** my final year project in computer vision
 
