@@ -27,7 +27,7 @@ The idea is to follow moving objects in video. I will share the details when the
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| [Flex and IMU orientation tracker](https://github.com/nominewgit-hub/Flex-Sensor-MPU6050-Orientation-Tracking-System) | Measures bend, roll, pitch and yaw 100 times per second | Arduino, C++, MPU6050 |
+| [Flex and IMU orientation tracker](https://github.com/nominewgit-hub/Flex-Sensor-MPU6050-Orientation-Tracking-System) | Combines a flex sensor and a motion sensor into bend, roll, pitch and yaw | Arduino, C++, MPU6050 |
 | [SMS spam classifier](https://github.com/nominewgit-hub/Identify-Spam-SMS-Messages-Using-Artificial-Intelligence-AI-) | Catches 87.5% of spam and rarely flags a normal message | Python, scikit-learn, Streamlit |
 | [CV builder](https://github.com/nominewgit-hub/Professional-CV-Builder-Interactive-Resume-Generator) ([live](https://nominewgit-hub.github.io/Professional-CV-Builder-Interactive-Resume-Generator/)) | Turns a five-step form into a printable CV | JavaScript, HTML, CSS |
 | [Weather app](https://github.com/nominewgit-hub/Weather-App) ([live](https://nominewgit-hub.github.io/Weather-App/)) | Shows current weather for any city | JavaScript, Open-Meteo |
